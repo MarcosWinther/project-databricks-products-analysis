@@ -124,6 +124,60 @@ O dataset `products.csv` é a base **AdventureWorks** disponibilizada pela Micro
 
 <br>
 
+
+## 📊 Resultados
+
+Resultados obtidos com a execução completa do pipeline (camada Gold):
+
+### 📈 KPIs gerais do catálogo
+
+| Indicador | Valor |
+|-----------|-------|
+| Total de produtos | **295** |
+| Categorias distintas | **37** |
+| Preço médio (USD) | **744.60** |
+| Preço mínimo (USD) | **2.29** |
+| Preço máximo (USD) | **3,578.27** |
+
+### 🏆 Top 10 categorias com mais produtos
+
+| Categoria | Produtos | Preço Médio (USD) | Mín (USD) | Máx (USD) |
+|-----------|----------|-------------------|-----------|-----------|
+| Road Bikes | 43 | 1,597.45 | 539.99 | 3,578.27 |
+| Road Frames | 33 | 780.04 | 337.22 | 1,431.50 |
+| Mountain Bikes | 32 | 1,683.36 | 539.99 | 3,399.99 |
+| Mountain Frames | 28 | 678.25 | 249.79 | 1,364.50 |
+| Touring Bikes | 22 | 1,425.25 | 742.35 | 2,384.07 |
+| Touring Frames | 18 | 631.42 | 333.42 | 1,003.91 |
+| Wheels | 14 | 220.93 | 60.75 | 357.06 |
+| Tires and Tubes | 11 | 19.48 | 2.29 | 35.00 |
+| Saddles | 9 | 39.63 | 27.12 | 52.64 |
+| Handlebars | 8 | 73.89 | 44.54 | 120.27 |
+
+### 💰 Distribuição por faixa de preço
+
+| Faixa de Preço | Produtos | Preço Médio (USD) |
+|----------------|----------|-------------------|
+| Até 50 | 53 | 27.17 |
+| 50 a 500 | 106 | 198.17 |
+| 500 a 1500 | 97 | 958.25 |
+| Acima de 1500 | 39 | 2,673.32 |
+
+### 🔎 Principais insights
+
+- A categoria com mais produtos é **Road Bikes (43)**, seguida de Road Frames (33) e Mountain Bikes (32)
+- Maiores preços médios: **Mountain Bikes (1,683.36)**, Road Bikes (1,597.45) e Touring Bikes (1,425.25) — a base é dominada por bicicletas e quadros
+- Acessórios (caps, cleaners, bottles and cages, tires and tubes) concentram os menores preços
+- A maioria dos produtos (106) está na faixa de 50 a 500 USD, mas os 39 itens acima de 1.500 USD puxam a média para cima
+
+### ✅ Validação de qualidade
+
+- **Bronze e Silver com 295 registros e 295 `product_id` distintos** — nenhuma duplicata
+- Somatório das agregações Gold (37 categorias + 4 faixas de preço) fecha exatamente em **295**
+- **Zero valores nulos** nas colunas de negócio em todas as camadas
+
+<br>
+
 <br>
 
 
