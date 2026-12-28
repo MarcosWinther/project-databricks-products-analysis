@@ -12,6 +12,7 @@ __pycache__/
 # Databricks (CLI local e artefatos de bundles)
 .databricks/
 .bundle/
+*.crc
 
 # Ambiente virtual e segredos
 .venv/
