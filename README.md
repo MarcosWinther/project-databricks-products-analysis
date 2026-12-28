@@ -1,5 +1,12 @@
 # 📊 Project Databricks Products Analysis
 
+[![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)](https://www.databricks.com/)
+[![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)](https://spark.apache.org/)
+[![PySpark](https://img.shields.io/badge/PySpark-3776AB?style=flat-square&logo=python&logoColor=white)](https://spark.apache.org/docs/latest/api/python/index.html)
+[![Delta Lake](https://img.shields.io/badge/Delta_Lake-00B5E2?style=flat-square)](https://delta.io/)
+[![Unity Catalog](https://img.shields.io/badge/Unity_Catalog-42556B?style=flat-square)](https://www.databricks.com/product/unity-catalog)
+[![Licença: MIT](https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=flat-square)](LICENSE)
+
 Bem-vindo ao repositório **Project Databricks Products Analysis**, um projeto de pipeline de dados com arquitetura **medallion (Bronze ➡️ Silver ➡️ Gold)** utilizando a plataforma **Databricks** com **PySpark** e **Unity Catalog**! 🚀
 
 <br>
