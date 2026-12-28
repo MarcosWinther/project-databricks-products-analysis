@@ -8,3 +8,15 @@
 __pycache__/
 *.py[cod]
 *$py.class
+
+# Databricks (CLI local e artefatos de bundles)
+.databricks/
+.bundle/
+
+# Ambiente virtual e segredos
+.venv/
+venv/
+.env
+
+# Logs
+*.log
